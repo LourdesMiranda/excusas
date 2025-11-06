@@ -1,5 +1,13 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
 body{
-    background: white;
+    background: #000000;
+    color: #ffffff;
+}
+
+img{
+    margin-bottom: 20px;
+    margin-top: 20px;
+    width: 400px;
+    height: 400px;
 }
